@@ -1,0 +1,38 @@
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 200px;
+      background-color: rgb(190, 213, 233);
+    }
+
+    .luz {
+      width: 100px;
+      height: 100px;
+      margin: 20px auto;
+      border-radius: 50%;
+      background-color: gray;
+      transition: background-color 0.3s;
+    }
+
+    .rojo{
+  background-color: red;
+  opacity: 1;
+  box-shadow: 0 0 25px red, inset 0 0 10px rgba(0,0,0,0.8);
+}
+.amarillo {
+  background-color: yellow;
+  opacity: 1;
+  box-shadow: 0 0 25px yellow, inset 0 0 10px rgba(0,0,0,0.8);
+}
+.verde {
+  background-color: limegreen;
+  opacity: 1;
+  box-shadow: 0 0 25px limegreen, inset 0 0 10px rgba(0,0,0,0.8);
+}
+
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  
